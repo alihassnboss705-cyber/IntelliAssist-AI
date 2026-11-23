@@ -1,0 +1,23 @@
+.env
+venv/
+__pycache__/
+
+# Python
+*.py[cod]
+__pycache__/
+venv/
+.venv/
+
+# Environment secrets
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# Backup files
+*.bak
+*.before_*.bak
+
+# Temporary test files
+test_edit.txt
