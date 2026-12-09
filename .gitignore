@@ -21,3 +21,14 @@ venv/
 
 # Temporary test files
 test_edit.txt
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Local backups
+*.backup_*
+
+# Application logs
+*.log
